@@ -1,6 +1,6 @@
 /* Lubnaa Abdur Rahman - offline shell.
    Bump CACHE when the page changes so clients pick up the new build. */
-const CACHE = 'lar-v1';
+const CACHE = 'lar-v2';
 const ASSETS = [
   './',
   './index.html',
